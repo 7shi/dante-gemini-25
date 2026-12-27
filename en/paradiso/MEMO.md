@@ -6,7 +6,7 @@ Only plain errors are listed: a wrong subject, object or speaker, a word taken f
 
 This memo has 35 points: 1 high (the meaning is wrong or reversed, or the text is not translated), 6 medium (a clear error of detail) and 28 low (small but plain). 1 of the low points is in the summaries (`en/paradiso.md`). 17 are shared with the Japanese and marked so (see [ja/paradiso/MEMO.md](../../ja/paradiso/MEMO.md)); the others concern the English only. “l.” is a line of the poem, which is also the line of the file. The wording before the fix and the suggested one are in `code` type, with “/” for a line break. The points under “Left unchanged” and the cross-canto points are not counted.
 
-The fixes were applied on 2026-12-28 as suggested: 34 of the 35 points. The findings below describe the text before the fixes (31dcf9a). The 15 lines of 18:100–114 are still in Italian: the text of this repository is that of Gemini 2.5 Pro, so they wait to be translated with it, and the translation given here is for reference. `PROPER_NOUNS.tsv` has *Tobit* now. The names in their Italian form are left as they are.
+The fixes were applied on 2026-12-28: 34 of the 35 points as suggested, and the 15 lines of 18:100–114, which were left in Italian, by translating them again with Gemini 2.5 Pro, since the text of this repository is its translation. The new lines were read against the Italian and have no plain error. The translation of them given here is for reference. The findings below describe the text before the fixes (31dcf9a). `PROPER_NOUNS.tsv` has *Tobit* now. The names in their Italian form are left as they are.
 
 Not verified: the summaries (`en/paradiso.md`, `en/paradiso-1.md`) were checked only at the places where the translation has a finding.
 
@@ -455,4 +455,4 @@ Places that were in doubt. The present text can stand as a reading of the Italia
 Matters that run through several cantos. They are only listed here and are not counted.
 
 - **Classical and geographical names**: some keep their Italian form: Buggea (9:92), Sicheo (9:98, but Sychaeus in *Inferno* 5:62), Demofoonte (9:101), Parmenide, Melisso and Brisso (13:125). The English column of `PROPER_NOUNS.tsv` has the same forms, so they are not counted as errors. If they are to change, the table changes with them.
-- **Lines left in Italian**: only 18:100–114.
+- **Lines left in Italian**: only 18:100–114, translated now.

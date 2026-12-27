@@ -7,7 +7,7 @@ This project translates Dante's Divine Comedy from Italian to English and Japane
 > [!NOTE]
 > All translations in this repository are machine-generated (Gemini 2.5 Pro) and have not been reviewed by a human translator.
 > Plain errors found in a comparison with the Italian by Claude Opus 5.6 have been corrected, as recorded in the `MEMO.md` of each canticle in `en/` and `ja/`.
-> Errors and mistranslations may still be present. In the English, *Purgatorio* 13:94–154 and *Paradiso* 18:100–114 are not translated yet.
+> Errors and mistranslations may still be present.
 > These files are provided as-is for reference and study purposes only.
 
 ## Workflow

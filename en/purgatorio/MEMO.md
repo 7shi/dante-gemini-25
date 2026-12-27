@@ -6,7 +6,7 @@ Only plain errors are listed: a wrong subject, object or speaker, a word taken f
 
 This memo has 24 points: 1 high (the meaning is wrong or reversed, or the text is not translated), 5 medium (a clear error of detail) and 18 low (small but plain). 12 are shared with the Japanese and marked so (see [ja/purgatorio/MEMO.md](../../ja/purgatorio/MEMO.md)); the others concern the English only. “l.” is a line of the poem, which is also the line of the file. The wording before the fix and the suggested one are in `code` type, with “/” for a line break. The points under “Left unchanged” and the cross-canto points are not counted.
 
-The fixes were applied on 2026-12-28 as suggested: 23 of the 24 points. The findings below describe the text before the fixes (31dcf9a). The 61 lines of 13:94–154 are still in Italian: the text of this repository is that of Gemini 2.5 Pro, so they wait to be translated with it, and the translation given here is for reference. The comma at the end of 31:83 was removed together with the fix of 31:84.
+The fixes were applied on 2026-12-28: 23 of the 24 points as suggested, and the 61 lines of 13:94–154, which were left in Italian, by translating them again with Gemini 2.5 Pro, since the text of this repository is its translation. The new lines were read against the Italian and have no plain error; only their quotation marks were changed, to the curly ones of the rest of the canto. The translation of them given here is for reference. The findings below describe the text before the fixes (31dcf9a). The comma at the end of 31:83 was removed together with the fix of 31:84.
 
 Not verified: the summaries (`en/purgatorio.md`, `en/purgatorio-1.md`) were checked only at the places where the translation has a finding.
 
@@ -494,4 +494,4 @@ Places that were in doubt. The present text can stand as a reading of the Italia
 Matters that run through several cantos. They are only listed here and are not counted.
 
 - **`duca`**: see 5:2, and 8:97 in the *Inferno*.
-- **Lines left in Italian**: only 13:94–154. Every other canto has all its lines in English, apart from the Latin and Provençal kept from the original.
+- **Lines left in Italian**: only 13:94–154, translated now. Every other canto has all its lines in English, apart from the Latin and Provençal kept from the original.
