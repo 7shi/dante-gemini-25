@@ -5,8 +5,9 @@ This project translates Dante's Divine Comedy from Italian to English and Japane
 **[Read online](https://7shi.github.io/dante-gemini-25/)** — each canto as a line-by-line Italian/English/Japanese page, split into segments with the segment summary above each one, plus, per canticle (Inferno/Purgatorio/Paradiso), an index page with the Italian/English/Japanese one-line summary of every canto and a summary page with the segment summaries, side by side.
 
 > [!NOTE]
-> All translations in this repository are machine-generated (Gemini 2.5 Pro) and have not been reviewed or corrected by a human translator.
-> Errors and mistranslations are present throughout.
+> All translations in this repository are machine-generated (Gemini 2.5 Pro) and have not been reviewed by a human translator.
+> Plain errors found in an AI-assisted comparison with the Italian have been corrected, as recorded in the `MEMO.md` of each canticle in `en/` and `ja/`.
+> Errors and mistranslations may still be present. In the English, *Purgatorio* 13:94–154 and *Paradiso* 18:100–114 are not translated yet.
 > These files are provided as-is for reference and study purposes only.
 
 ## Workflow
