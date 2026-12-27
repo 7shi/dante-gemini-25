@@ -4,11 +4,11 @@ Review notes on the AI-generated Japanese translation (`ja/purgatorio/*.txt`) of
 
 Only plain errors are listed: a wrong subject, object or speaker, a word taken for another, a negation or condition lost or turned round, something left out, or a sentence that cannot be understood. Wording, tone, register and literal translations that can be understood are left as they are, and the suggestions change as little as possible. Places that are not plainly wrong are under “Left unchanged”.
 
-This memo has 80 points: 2 high (the meaning is wrong or reversed, or the text is not translated), 28 medium (a clear error of detail) and 50 low (small but plain). 2 of the low points are in the summaries (`ja/purgatorio.md`). 12 are shared with the English and marked so (see [en/purgatorio/MEMO.md](../../en/purgatorio/MEMO.md)); the others concern the Japanese only. “l.” is a line of the poem, which is also the line of the file. The wording before the fix and the suggested one are in `code` type, with “/” for a line break. The points under “Left unchanged” and the cross-canto points are not counted.
+This memo has 99 points: 2 high (the meaning is wrong or reversed, or the text is not translated), 31 medium (a clear error of detail) and 66 low (small but plain). 3 of the medium and 18 of the low points are in the summaries (`ja/purgatorio.md`, `ja/purgatorio-1.md`). 21 are shared with the English and marked so (see [en/purgatorio/MEMO.md](../../en/purgatorio/MEMO.md)); the others concern the Japanese only. “l.” is a line of the poem, which is also the line of the file. The wording before the fix and the suggested one are in `code` type, with “/” for a line break. The points under “Left unchanged” and the cross-canto points are not counted.
 
-The fixes were applied on 2026-12-28 as suggested: all 80 points. The findings below describe the text before the fixes (31dcf9a). Of the cross-canto points, `gradi`, `costa` and `riva` are settled by the fixes; the others are left as they are.
+The fixes were applied on 2026-12-28 as suggested: all 99 points. The findings below describe the text before the fixes (31dcf9a). Of the cross-canto points, `gradi`, `costa` and `riva` are settled by the fixes; the others are left as they are.
 
-Not verified: the summaries (`ja/purgatorio.md`, `ja/purgatorio-1.md`) were checked only at the places where the translation has a finding.
+The summaries (`ja/purgatorio.md`, `ja/purgatorio-1.md`) were checked first at the places where the translation or the Italian summary ([it/MEMO.md](../../it/MEMO.md)) has a finding, and then compared as a whole, sentence by sentence, with the Italian and English ones. The points of the second check are under “Summaries in three languages”. The Italian summaries have been corrected in the same way.
 
 Base text: the Italian of [dante-corpus](https://github.com/7shi/dante-corpus) (Project Gutenberg ebook 1000), from which the translations are made.
 
@@ -88,7 +88,7 @@ Target: [ja/purgatorio/06.txt](06.txt), [ja/purgatorio.md](../purgatorio.md)
 
 ### Summary (`purgatorio.md`)
 
-- **line 51** `狩りの最中に溺死した者` (Low). As in 6:15: the pursuit in a battle. Suggested: `追撃のさなかに溺死した者`.
+- **line 51** `狩りの最中に溺死した者` (Low). As in 6:15: the pursuit in a battle. Suggested: `追撃のさなかに溺死した者`. Shared with the English.
 
 ### Priority
 
@@ -96,15 +96,21 @@ Target: [ja/purgatorio/06.txt](06.txt), [ja/purgatorio.md](../purgatorio.md)
 
 ## Canto 7
 
-Target: [ja/purgatorio/07.txt](07.txt)
+Target: [ja/purgatorio/07.txt](07.txt), [ja/purgatorio.md](../purgatorio.md)
 
 ### Translation (`07.txt`)
 
 - **l. 59** `岸辺をさまよい歩き回ることはできます、` (Medium). *la costa* is the mountainside, not a shore. Italian: *e passeggiar la costa intorno errando*. Suggested: `山腹をさまよい歩き回ることはできます、`.
 
+### Summary (`purgatorio.md`)
+
+- **line 65** `日没後にはダンテが越えることのできない線` (Low). In 7:53–54 Sordello says it to Virgil. Suggested: `日没後にはウェルギリウスが越えることのできない線`. Shared with the English.
+- **line 67** `ウェルギリウスはまだ彼らの中に下りていかないよう助言する` (Medium). The speaker of 7:85–90 is Sordello, *'l Mantoan che ci avea vòlti*. Suggested: `ソルデッロはまだ彼らの中に下りていかないよう助言する`. Shared with the English.
+- **line 69** `「フランスの災厄」の悪徳な生涯を嘆くフランス王フィリップ3世とその舅シャルル1世` (Medium). In 7:109 the two are the father and the father-in-law of Philip the Fair: Philip III and Henry I of Navarre. Charles of Anjou is *colui dal maschio naso* of l. 113. Suggested: `「フランスの災厄」の父と舅であり、その悪徳な生涯を嘆くフランス王フィリップ3世とナバラ王エンリケ1世`. Shared with the English.
+
 ### Priority
 
-- Medium: l. 59.
+- Medium: l. 59; summary, line 67, line 69.
 
 ## Canto 8
 
@@ -359,12 +365,16 @@ Target: [ja/purgatorio/25.txt](25.txt)
 
 ## Canto 26
 
-Target: [ja/purgatorio/26.txt](26.txt)
+Target: [ja/purgatorio/26.txt](26.txt), [ja/purgatorio.md](../purgatorio.md)
 
 ### Translation (`26.txt`)
 
 - **l. 6** `空色の白い様相に変えていた。` (Low). *mutava in bianco aspetto di cilestro* is from blue to white. The present text joins the two into one color. Italian: *mutava in bianco aspetto di cilestro*. Suggested: `空色から白い様相へと変えていた。`.
 - **ll. 97–99** `私が、自らを父と名乗るのを聞いた時、 / 私と、そしてかつてなく / 甘美で優雅な愛の詩を用いた我が他の優れた師たちの父と。` (Medium). *nomar sé stesso il padre mio*: Guinizzelli, the father, says his own name. The present text has him call himself the father. Italian: *quand' io odo nomar sé stesso il padre / mio e de li altri miei miglior che mai / rime d'amore usar dolci e leggiadre*. Suggested: `私が、その父が自ら名乗るのを聞いた時、 / 私の、そしてかつてなく / 甘美で優雅な愛の詩を用いた我が他の優れた師たちの父が。`.
+
+### Summary (`purgatorio.md`)
+
+- **line 247** `自然に反する異性愛（「両性具有」）` (Low). In 26:82–84 the fault is the excess, *seguendo come bestie l'appetito*. The sin against nature is that of the other group. Suggested: `節度を失った異性愛（「両性具有」）`. Shared with the English.
 
 ### Priority
 
@@ -442,7 +452,7 @@ Target: [ja/purgatorio/31.txt](31.txt)
 
 ## Canto 32
 
-Target: [ja/purgatorio/32.txt](32.txt)
+Target: [ja/purgatorio/32.txt](32.txt), [ja/purgatorio-1.md](../purgatorio-1.md)
 
 ### Translation (`32.txt`)
 
@@ -450,21 +460,52 @@ Target: [ja/purgatorio/32.txt](32.txt)
 - **l. 69** `だが眠りをうまく装える者などいるだろうか。` (Low). *finga* is to depict: let whoever can depict falling asleep do so. The present text asks who can feign sleep. Italian: *ma qual vuol sia che l'assonnar ben finga*. Suggested: `だが眠りに落ちるさまは、うまく描ける者に任せよう。`.
 - **l. 73** `林檎の木の小花を見るように、` (Low). *a veder* goes with *condotti* (l. 76): they were led there to see the flowers. Italian: *Quali a veder de' fioretti del melo*. Suggested: `林檎の木の小花を見るために、`. Shared with the English.
 
+### Summary (`purgatorio-1.md`)
+
+- **line 32** `ついには娼婦と巨人に引きずり去られる` (Low). In 32:158 only the giant drags the cart away, and the whore with it. Suggested: `ついには娼婦もろとも巨人に引きずり去られる`. Shared with the English.
+
 ### Priority
 
 - Medium: l. 53.
 
 ## Canto 33
 
-Target: [ja/purgatorio/33.txt](33.txt)
+Target: [ja/purgatorio/33.txt](33.txt), [ja/purgatorio-1.md](../purgatorio-1.md)
 
 ### Translation (`33.txt`)
 
 - **l. 36** `神の復讐はスッペを恐れぬと。` (Medium). *suppe* are sops, bread dipped in wine. The common noun is transcribed, and 「スッペ」 means nothing in Japanese. Italian: *che vendetta di Dio non teme suppe*. Suggested: `神の復讐は酒に浸したパンなど恐れぬと。`.
 
+### Summary (`purgatorio-1.md`)
+
+- **line 33** `マティルダに彼をエウノエの川に浸させて` (Low). Dante drinks from it: *lo dolce ber* (33:138). He is immersed in the Lethe, in canto 31. Suggested: `マティルダに彼をエウノエの川へ導かせ、その水を飲ませて`. Shared with the English.
+
 ### Priority
 
 - Medium: l. 36.
+
+## Summaries in three languages
+
+Target: [ja/purgatorio.md](../purgatorio.md), [ja/purgatorio-1.md](../purgatorio-1.md)
+
+### Summary (`purgatorio.md`)
+
+- **Canto 1, line 9** `一本のしなやかな葦` (Low). The plant is humble. Italian (1:135): *l'umile pianta*. Suggested: `一本の慎ましい葦`.
+- **Canto 9, line 83** `夜明け前、王侯たちの谷で、ダンテは人間としての性に打ち負かされ、草の上で眠りに落ちる。彼は予言的な夢を見る。` (Medium). He falls asleep when the night has made nearly three steps (9:7–12). It is the dream that comes near the morning (9:13–19). Suggested: `王侯たちの谷で、ダンテは人間としての性に打ち負かされ、草の上で眠りに落ちる。夜明け前、彼は予言的な夢を見る。`. Shared with the English.
+- **Canto 11, line 107** `煉獄辺獄での待機` (Low). The place is the Ante-Purgatory, 「煉獄前域」 elsewhere. 「辺獄」 is Limbo. Suggested: `煉獄前域での待機`.
+- **Canto 11, line 107** `自らの将来の追放を暗示する` (Low). The exile is Dante's. 「自らの」 makes it Oderisi's. Suggested: `ダンテの将来の追放を暗示する`.
+- **Canto 15, line 141** `説明するよう求めます` (Low). This paragraph alone is in the polite style (です・ます); all the others are in the plain one. Every verb of it is changed. Suggested: `説明するよう求める`.
+- **Canto 16, line 153** `すべてが必要に迫られて動いているかのように` (Low). *necessità* is the necessity of fate, not a need. Italian (16:69): *movesse seco di necessitate*. Suggested: `すべてが必然によって動いているかのように`.
+- **Canto 22, line 205** `貪欲と浪費は共に煉獄されること` (Low). 「煉獄する」 is not a verb. Suggested: `貪欲と浪費は共に浄められること`.
+- **Canto 23, line 217** `煉獄辺獄を経て` (Low). As in line 107. Suggested: `煉獄前域を経て`.
+- **Canto 25, line 235** `神学的な説明` (Low). The Italian and English summaries have *scolastica*, “scholastic”. Suggested: `スコラ学的な説明`.
+- **Canto 27, line 253** `ダンテの決意は揺らぎ、溶けていく` (Low). What softens is his stubbornness in not entering the fire. 「決意」 says the opposite. Italian (27:40): *la mia durezza fatta solla*. Suggested: `ダンテの頑なさは揺らぎ、溶けていく`. Shared with the English.
+- **Canto 27, line 259** `煉獄の現世の火` (Low). *temporal* is that it lasts for a time, not that it is of this world; the translation has 「束の間の火」. Italian (27:127): *Il temporal foco e l'etterno*. Suggested: `煉獄の束の間の火`.
+- **Canto 30, line 285** `どうして幸福の山に登ることができたのか` (Low). The question is how he dared, not how he was able. Italian (30:74): *Come degnasti d'accedere al monte?* Suggested: `どうしてあえて幸福の山に登ったのか`.
+
+### One-line summary (`purgatorio-1.md`)
+
+- **Canto 1, line 1** `奇跡的に再生する葦で顔を洗い、腰に巻いて弟子を浄めるよう` (Low). The face is washed with dew, not with the reed (1:94–96, 121–129). Suggested: `弟子の顔を洗い、奇跡的に再生する葦を腰に巻いて浄めるよう`.
 
 ## Left unchanged
 

@@ -4,11 +4,11 @@ Review notes on the AI-generated Japanese translation (`ja/inferno/*.txt`) of al
 
 Only plain errors are listed: a wrong subject, object or speaker, a word taken for another, a negation or condition lost or turned round, something left out, or a sentence that cannot be understood. Wording, tone, register and literal translations that can be understood are left as they are, and the suggestions change as little as possible. Places that are not plainly wrong are under “Left unchanged”.
 
-This memo has 96 points: 3 high (the meaning is wrong or reversed, or the text is not translated), 33 medium (a clear error of detail) and 60 low (small but plain). 5 of the low points are in the summaries (`ja/inferno.md`). 27 are shared with the English and marked so (see [en/inferno/MEMO.md](../../en/inferno/MEMO.md)); the others concern the Japanese only. “l.” is a line of the poem, which is also the line of the file. The wording before the fix and the suggested one are in `code` type, with “/” for a line break. The points under “Left unchanged” and the cross-canto points are not counted.
+This memo has 103 points: 3 high (the meaning is wrong or reversed, or the text is not translated), 35 medium (a clear error of detail) and 65 low (small but plain). 2 of the medium and 10 of the low points are in the summaries (`ja/inferno.md`, `ja/inferno-1.md`). 29 are shared with the English and marked so (see [en/inferno/MEMO.md](../../en/inferno/MEMO.md)); the others concern the Japanese only. “l.” is a line of the poem, which is also the line of the file. The wording before the fix and the suggested one are in `code` type, with “/” for a line break. The points under “Left unchanged” and the cross-canto points are not counted.
 
-The fixes were applied on 2026-12-28 as suggested: all 96 points. The findings below describe the text before the fixes (31dcf9a). Of the cross-canto points, `viltà` is settled by the fixes; the quotation marks are left as they are.
+The fixes were applied on 2026-12-28 as suggested: all 103 points. The findings below describe the text before the fixes (31dcf9a). Of the cross-canto points, `viltà` is settled by the fixes; the quotation marks are left as they are.
 
-Not verified: the summaries (`ja/inferno.md`, `ja/inferno-1.md`) were checked only at the places where the translation has a finding.
+The summaries (`ja/inferno.md`, `ja/inferno-1.md`) were checked first at the places where the translation has a finding, and then compared as a whole, sentence by sentence, with the Italian and English ones. The points of the second check are under “Summaries in three languages”.
 
 Base text: the Italian of [dante-corpus](https://github.com/7shi/dante-corpus) (Project Gutenberg ebook 1000), from which the translations are made.
 
@@ -495,6 +495,23 @@ Target: [ja/inferno/34.txt](34.txt)
 ### Priority
 
 - Low-priority points only.
+
+## Summaries in three languages
+
+Target: [ja/inferno.md](../inferno.md), [ja/inferno-1.md](../inferno-1.md)
+
+### Summary (`inferno.md`)
+
+- **Canto 1, line 9** `語り手を苦しめる霊たちを見る地獄` (Medium). The spirits suffer; they do not torment the narrator. Italian summary: *dove vedrà gli spiriti dolenti*. Suggested: `語り手が苦しむ霊たちを見る地獄`.
+- **Canto 12, line 115** `ついには足首を浸すだけになり` (Low). The poem and the other two summaries have the feet. Italian (12:125): *sì che cocea pur li piedi*. Suggested: `ついには足を浸すだけになり`.
+- **Canto 15, line 143** `高名な聖職者や学者であり、文法学者プリスキアヌス、法学者フランチェスコ・ダッコルソ、そしてアンドレア・デ・モッツィ司教の名を挙げると答える` (Low). The sentence is broken: Brunetto answers and names them. Suggested: `高名な聖職者や学者だと答え、文法学者プリスキアヌス、法学者フランチェスコ・ダッコルソ、そしてアンドレア・デ・モッツィ司教の名を挙げる`.
+- **Canto 17, line 159** `長居するなと忠告した魂を怒らせたことを恐れ` (Medium). It is Virgil who told him to be brief, and Dante fears that a longer stay would vex him. Italian (17:76–78): *E io, temendo no 'l più star crucciasse / lui che di poco star m'avea 'mmonito, / torna'mi in dietro da l'anime lasse*. Suggested: `これ以上とどまれば、長居するなと忠告したウェルギリウスを苛立たせると恐れ`. Shared with the English.
+- **Canto 28, line 259** `ピエールは彼の口をこじ開けて` (Low). The same paragraph has 「ピエル・ダ・メディチーナ」. Suggested: `ピエルは彼の口をこじ開けて`.
+- **Canto 34, line 317** `その毛と凍てついた皮膚の間を` (Low). *le gelate croste* (34:75) is the crust of ice, not skin. Suggested: `その毛と凍てついた氷の殻の間を`.
+
+### One-line summary (`inferno-1.md`)
+
+- **Canto 6, line 6** `凍える雨の下でケルベロスに苦しめられる中、ダンテは大食の罪人チャッコに出会って` (Low). The sentence has Dante tormented by Cerberus. It is the gluttons. Suggested: `凍える雨の下でケルベロスに苦しめられる大食の罪人たちの中で、ダンテはチャッコに出会って`. Shared with the English.
 
 ## Left unchanged
 

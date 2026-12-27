@@ -4,11 +4,11 @@ Review notes on the AI-generated Japanese translation (`ja/paradiso/*.txt`) of a
 
 Only plain errors are listed: a wrong subject, object or speaker, a word taken for another, a negation or condition lost or turned round, something left out, or a sentence that cannot be understood. Wording, tone, register and literal translations that can be understood are left as they are, and the suggestions change as little as possible. Places that are not plainly wrong are under “Left unchanged”.
 
-This memo has 73 points: 1 high (the meaning is wrong or reversed, or the text is not translated), 27 medium (a clear error of detail) and 45 low (small but plain). 1 of the low points is in the summaries (`ja/paradiso.md`). 17 are shared with the English and marked so (see [en/paradiso/MEMO.md](../../en/paradiso/MEMO.md)); the others concern the Japanese only. “l.” is a line of the poem, which is also the line of the file, except in canto 10, ll. 84–138 (see there). The wording before the fix and the suggested one are in `code` type, with “/” for a line break. The points under “Left unchanged” and the cross-canto points are not counted.
+This memo has 81 points: 1 high (the meaning is wrong or reversed, or the text is not translated), 29 medium (a clear error of detail) and 51 low (small but plain). 2 of the medium and 7 of the low points are in the summaries (`ja/paradiso.md`, `ja/paradiso-1.md`). 20 are shared with the English and marked so (see [en/paradiso/MEMO.md](../../en/paradiso/MEMO.md)); the others concern the Japanese only. “l.” is a line of the poem, which is also the line of the file, except in canto 10, ll. 84–138 (see there). The wording before the fix and the suggested one are in `code` type, with “/” for a line break. The points under “Left unchanged” and the cross-canto points are not counted.
 
-The fixes were applied on 2026-12-28 as suggested: all 73 points. The findings below describe the text before the fixes (31dcf9a). The name table (`PROPER_NOUNS.tsv`, `ja/NAMES.md`) has 「トビト」 now, and the lines of canto 10 are those of the Italian again. Of the cross-canto points, `viso` and `segno` are settled by the fixes; the others are left as they are.
+The fixes were applied on 2026-12-28 as suggested: all 81 points. The findings below describe the text before the fixes (31dcf9a). The name table (`PROPER_NOUNS.tsv`, `ja/NAMES.md`) has 「トビト」 now, and the lines of canto 10 are those of the Italian again. Of the cross-canto points, `viso` and `segno` are settled by the fixes; the others are left as they are.
 
-Not verified: the summaries (`ja/paradiso.md`, `ja/paradiso-1.md`) were checked only at the places where the translation has a finding.
+The summaries (`ja/paradiso.md`, `ja/paradiso-1.md`) were checked first at the places where the translation or the Italian summary ([it/MEMO.md](../../it/MEMO.md)) has a finding, and then compared as a whole, sentence by sentence, with the Italian and English ones. The points of the second check are under “Summaries in three languages”. The points in the summaries of cantos 4, 5 and 19 were added after a reading of the Italian ones, which have been corrected in the same way.
 
 Base text: the Italian of [dante-corpus](https://github.com/7shi/dante-corpus) (Project Gutenberg ebook 1000), from which the translations are made.
 
@@ -51,12 +51,16 @@ Target: [ja/paradiso/03.txt](03.txt)
 
 ## Canto 4
 
-Target: [ja/paradiso/04.txt](04.txt)
+Target: [ja/paradiso/04.txt](04.txt), [ja/paradiso.md](../paradiso.md)
 
 ### Translation (`04.txt`)
 
 - **l. 32** `今しがたそなたに現れたこの霊たちと違って。` (Medium). *in altro cielo ... che questi spirti*: they have their seats in no other heaven than these spirits. 「違って」 says that they differ from them. Italian: *che questi spirti che mo t'appariro*. Suggested: `今しがたそなたに現れたこの霊たちとは別の天に。`.
 - **l. 48** `またトビアを再び健やかにした、あの方をも。` (Low). *l'altro che Tobia rifece sano*: the one who is healed is the father, Tobit. The Italian has one name for both, and 「トビア」 is the son. The name table (`PROPER_NOUNS.tsv`, `NAMES.md`) has only 「トビア」, so the entry changes with it. Italian: *e l'altro che Tobia rifece sano*. Suggested: `またトビトを再び健やかにした、あの方をも。`. Shared with the English.
+
+### Summary (`paradiso.md`)
+
+- **line 35** `それほど完全な意志を持っていなかった。さもなければ、ローレンスやムキウスがそうしたように、自由になった後で修道院に戻っていたはずである` (Low). In 4:82–86 Lawrence and Mucius are examples of a whole will. The present text has them return to the cloister. Suggested: `ローレンスやムキウスほど完全な意志を持っていなかった。さもなければ、自由になった後で修道院に戻っていたはずである`. Shared with the English.
 
 ### Priority
 
@@ -64,13 +68,17 @@ Target: [ja/paradiso/04.txt](04.txt)
 
 ## Canto 5
 
-Target: [ja/paradiso/05.txt](05.txt)
+Target: [ja/paradiso/05.txt](05.txt), [ja/paradiso.md](../paradiso.md)
 
 ### Translation (`05.txt`)
 
 - **l. 3** `あなたの顔の力を私が打ち負かすほどに` (Low). *viso* is the power of sight here, not the face. Italian: *sì che del viso tuo vinco il valore*. Suggested: `あなたの視力を私が打ち負かすほどに`.
 - **l. 35** `しかし聖なる教会がこのことにおいて免償を与えるゆえに` (Low). *dispensa* is that the Church grants dispensation from vows. 「免償」 is an indulgence. Italian: *ma perché Santa Chiesa in ciò dispensa*. Suggested: `しかし聖なる教会がこのことにおいて免除を与えるゆえに`.
 - **l. 120** `我らによって明らかにされることを、汝の望むままに満たされよ」。` (Low). *di noi chiarirti* is to be told about these spirits. Italian: *di noi chiarirti, a tuo piacer ti sazia»*. Suggested: `我らについて明らかにされることを、汝の望むままに満たされよ」。`. Shared with the English.
+
+### Summary (`paradiso.md`)
+
+- **line 41** `ダンテの口に出されない問い` (Low). Dante has asked it aloud in 4:136–138. Suggested: `ダンテの問い`. Shared with the English.
 
 ### Priority
 
@@ -259,15 +267,19 @@ Target: [ja/paradiso/18.txt](18.txt)
 
 ## Canto 19
 
-Target: [ja/paradiso/19.txt](19.txt)
+Target: [ja/paradiso/19.txt](19.txt), [ja/paradiso.md](../paradiso.md)
 
 ### Translation (`19.txt`)
 
 - No issues found.
 
+### Summary (`paradiso.md`)
+
+- **line 181** `シチリア王フェデリーコ3世の貪欲、そしてアンジュー家のシャルル2世の卑劣さ` (Medium). In 19:130–131 both the avarice and the baseness are Frederick's. Of Charles (19:127–129) it is said that his goodness is marked with an I (one) and the contrary with an M (a thousand). Suggested: `シチリア王フェデリーコ3世の貪欲と卑劣さ、そしてアンジュー家のシャルル2世のわずかな善行と数多の悪行`. Shared with the English.
+
 ### Priority
 
-- Nothing to do.
+- Medium: summary, line 181.
 
 ## Canto 20
 
@@ -457,6 +469,21 @@ Target: [ja/paradiso/33.txt](33.txt)
 ### Priority
 
 - Nothing to do.
+
+## Summaries in three languages
+
+Target: [ja/paradiso.md](../paradiso.md), [ja/paradiso-1.md](../paradiso-1.md)
+
+### Summary (`paradiso.md`)
+
+- **Canto 16, line 151** `「正当な侮蔑」` (Low). *disdegno* is indignation here; the translation has 「正当な憤り」. Italian (16:137): *per lo giusto disdegno che v'ha morti*. Suggested: `「正当な憤り」`.
+- **Canto 22, line 209** `ベアトリーチェの一瞥に促され` (Low). It is a sign, not a glance. Italian (22:101): *con un sol cenno su per quella scala*. Suggested: `ベアトリーチェの合図に促され`.
+- **Canto 30, line 287** `第一動天` (Low). The Primum Mobile is 「原動天」 everywhere else. Suggested: `原動天`.
+- **Canto 31, line 297** `ヴェロニカの聖骸布` (Low). The Veronica is the cloth with the face of Christ (聖顔布), not the shroud. Italian (31:104): *viene a veder la Veronica nostra*. Suggested: `ヴェロニカの聖顔布`.
+
+### One-line summary (`paradiso-1.md`)
+
+- **Canto 15, line 15** `曽祖父カッチャグイーダの魂に出会い、愛情深く迎えられ` (Medium). Cacciaguida is the great-great-grandfather (*trisavolo*); the great-grandfather is his son, as line 139 of `paradiso.md` has it. The rest of the sentence also has Dante telling of his own life and martyrdom. Suggested: `高祖父カッチャグイーダの魂に出会い、カッチャグイーダは彼を愛情深く迎え`.
 
 ## Left unchanged
 

@@ -4,11 +4,11 @@ Review notes on the AI-generated English translation (`en/inferno/*.txt`) of all
 
 Only plain errors are listed: a wrong subject, object or speaker, a word taken for another, a negation or condition lost or turned round, something left out, or a sentence that cannot be understood. Wording, tone, register and literal translations that can be understood are left as they are, and the suggestions change as little as possible. Places that are not plainly wrong are under “Left unchanged”.
 
-This memo has 45 points: 1 high (the meaning is wrong or reversed, or the text is not translated), 12 medium (a clear error of detail) and 32 low (small but plain). 2 of the low points are in the summaries (`en/inferno.md`). 27 are shared with the Japanese and marked so (see [ja/inferno/MEMO.md](../../ja/inferno/MEMO.md)); the others concern the English only. “l.” is a line of the poem, which is also the line of the file. The wording before the fix and the suggested one are in `code` type, with “/” for a line break. The points under “Left unchanged” and the cross-canto points are not counted.
+This memo has 47 points: 1 high (the meaning is wrong or reversed, or the text is not translated), 13 medium (a clear error of detail) and 33 low (small but plain). 1 of the medium and 3 of the low points are in the summaries (`en/inferno.md`, `en/inferno-1.md`). 29 are shared with the Japanese and marked so (see [ja/inferno/MEMO.md](../../ja/inferno/MEMO.md)); the others concern the English only. “l.” is a line of the poem, which is also the line of the file. The wording before the fix and the suggested one are in `code` type, with “/” for a line break. The points under “Left unchanged” and the cross-canto points are not counted.
 
-The fixes were applied on 2026-12-28 as suggested: all 45 points. The findings below describe the text before the fixes (31dcf9a). Of the cross-canto points, `duca` and the false friends are settled by the fixes; the quotation marks are left as they are.
+The fixes were applied on 2026-12-28 as suggested: all 47 points. The findings below describe the text before the fixes (31dcf9a). Of the cross-canto points, `duca` and the false friends are settled by the fixes; the quotation marks are left as they are.
 
-Not verified: the summaries (`en/inferno.md`, `en/inferno-1.md`) were checked only at the places where the translation has a finding.
+The summaries (`en/inferno.md`, `en/inferno-1.md`) were checked first at the places where the translation has a finding, and then compared as a whole, sentence by sentence, with the Italian and Japanese ones. The points of the second check are under “Summaries in three languages”.
 
 Base text: the Italian of [dante-corpus](https://github.com/7shi/dante-corpus) (Project Gutenberg ebook 1000), from which the translations are made.
 
@@ -446,6 +446,18 @@ Target: [en/inferno/34.txt](34.txt)
 ### Priority
 
 - Low-priority points only.
+
+## Summaries in three languages
+
+Target: [en/inferno.md](../inferno.md), [en/inferno-1.md](../inferno-1.md)
+
+### Summary (`inferno.md`)
+
+- **Canto 17, line 159** `Fearing he has irritated the soul who had warned him not to stay` (Medium). It is Virgil who told him to be brief, and Dante fears that a longer stay would vex him. Italian (17:76–78): *E io, temendo no 'l più star crucciasse / lui che di poco star m'avea 'mmonito, / torna'mi in dietro da l'anime lasse*. Suggested: `Fearing that a longer stay would vex Virgil, who had warned him to be brief`. Shared with the Japanese.
+
+### One-line summary (`inferno-1.md`)
+
+- **Canto 6, line 6** `under a freezing rain and tormented by Cerberus, Dante meets the glutton Ciacco` (Low). The sentence has Dante tormented by Cerberus. It is the gluttons. Suggested: `among the gluttons tormented by Cerberus under a freezing rain, Dante meets Ciacco`. Shared with the Japanese.
 
 ## Left unchanged
 

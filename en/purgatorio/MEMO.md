@@ -4,11 +4,11 @@ Review notes on the AI-generated English translation (`en/purgatorio/*.txt`) of 
 
 Only plain errors are listed: a wrong subject, object or speaker, a word taken for another, a negation or condition lost or turned round, something left out, or a sentence that cannot be understood. Wording, tone, register and literal translations that can be understood are left as they are, and the suggestions change as little as possible. Places that are not plainly wrong are under “Left unchanged”.
 
-This memo has 24 points: 1 high (the meaning is wrong or reversed, or the text is not translated), 5 medium (a clear error of detail) and 18 low (small but plain). 12 are shared with the Japanese and marked so (see [ja/purgatorio/MEMO.md](../../ja/purgatorio/MEMO.md)); the others concern the English only. “l.” is a line of the poem, which is also the line of the file. The wording before the fix and the suggested one are in `code` type, with “/” for a line break. The points under “Left unchanged” and the cross-canto points are not counted.
+This memo has 33 points: 1 high (the meaning is wrong or reversed, or the text is not translated), 8 medium (a clear error of detail) and 24 low (small but plain). 3 of the medium and 6 of the low points are in the summaries (`en/purgatorio.md`, `en/purgatorio-1.md`). 21 are shared with the Japanese and marked so (see [ja/purgatorio/MEMO.md](../../ja/purgatorio/MEMO.md)); the others concern the English only. “l.” is a line of the poem, which is also the line of the file. The wording before the fix and the suggested one are in `code` type, with “/” for a line break. The points under “Left unchanged” and the cross-canto points are not counted.
 
-The fixes were applied on 2026-12-28: 23 of the 24 points as suggested, and the 61 lines of 13:94–154, which were left in Italian, by translating them again with Gemini 2.5 Pro, since the text of this repository is its translation. The new lines were read against the Italian and have no plain error; only their quotation marks were changed, to the curly ones of the rest of the canto. The translation of them given here is for reference. The findings below describe the text before the fixes (31dcf9a). The comma at the end of 31:83 was removed together with the fix of 31:84.
+The fixes were applied on 2026-12-28: 32 of the 33 points as suggested, and the 61 lines of 13:94–154, which were left in Italian, by translating them again with Gemini 2.5 Pro, since the text of this repository is its translation. The new lines were read against the Italian and have no plain error; only their quotation marks were changed, to the curly ones of the rest of the canto. The translation of them given here is for reference. The findings below describe the text before the fixes (31dcf9a). The comma at the end of 31:83 was removed together with the fix of 31:84.
 
-Not verified: the summaries (`en/purgatorio.md`, `en/purgatorio-1.md`) were checked only at the places where the translation has a finding.
+The summaries (`en/purgatorio.md`, `en/purgatorio-1.md`) were checked first at the places where the translation or the Italian summary ([it/MEMO.md](../../it/MEMO.md)) has a finding, and then compared as a whole, sentence by sentence, with the Italian and Japanese ones. The points of the second check are under “Summaries in three languages”. The Italian summaries have been corrected in the same way.
 
 Base text: the Italian of [dante-corpus](https://github.com/7shi/dante-corpus) (Project Gutenberg ebook 1000), from which the translations are made.
 
@@ -75,11 +75,15 @@ Target: [en/purgatorio/05.txt](05.txt)
 
 ## Canto 6
 
-Target: [en/purgatorio/06.txt](06.txt)
+Target: [en/purgatorio/06.txt](06.txt), [en/purgatorio.md](../purgatorio.md)
 
 ### Translation (`06.txt`)
 
 - **l. 81** `to make festival for his citizen here;` (Low). *cittadin suo* is a man of the same city. Italian: *di fare al cittadin suo quivi festa*. Suggested: `to make festival for his fellow citizen here;`. Shared with the Japanese.
+
+### Summary (`purgatorio.md`)
+
+- **line 51** `another who drowned while hunting` (Low). As in 6:15: the pursuit in a battle, not a hunt. Suggested: `another who drowned in the chase`. Shared with the Japanese.
 
 ### Priority
 
@@ -87,15 +91,21 @@ Target: [en/purgatorio/06.txt](06.txt)
 
 ## Canto 7
 
-Target: [en/purgatorio/07.txt](07.txt)
+Target: [en/purgatorio/07.txt](07.txt), [en/purgatorio.md](../purgatorio.md)
 
 ### Translation (`07.txt`)
 
 - No issues found.
 
+### Summary (`purgatorio.md`)
+
+- **line 65** `a line on the ground that Dante would not be able to cross` (Low). In 7:53–54 Sordello says it to Virgil. Suggested: `a line on the ground that Virgil would not be able to cross`. Shared with the Japanese.
+- **line 67** `Virgil advises not to descend among them yet` (Medium). The speaker of 7:85–90 is Sordello, *'l Mantoan che ci avea vòlti*. Suggested: `Sordello advises not to descend among them yet`. Shared with the Japanese.
+- **line 69** `Philip III of France and his father-in-law Charles I of Anjou, grieving over the vicious life of the 'plague of France'` (Medium). In 7:109 the two are the father and the father-in-law of Philip the Fair: Philip III and Henry I of Navarre. Charles of Anjou is *colui dal maschio naso* of l. 113. Suggested: `Philip III of France and Henry I of Navarre, father and father-in-law of the 'plague of France', grieving over his vicious life`. Shared with the Japanese.
+
 ### Priority
 
-- Nothing to do.
+- Medium: summary, line 67, line 69.
 
 ## Canto 8
 
@@ -383,15 +393,19 @@ Target: [en/purgatorio/25.txt](25.txt)
 
 ## Canto 26
 
-Target: [en/purgatorio/26.txt](26.txt)
+Target: [en/purgatorio/26.txt](26.txt), [en/purgatorio.md](../purgatorio.md)
 
 ### Translation (`26.txt`)
 
 - No issues found.
 
+### Summary (`purgatorio.md`)
+
+- **line 247** `guilty of unnatural heterosexual lust` (Low). In 26:82–84 the fault is the excess, *seguendo come bestie l'appetito*. The sin against nature is that of the other group. Suggested: `guilty of unrestrained heterosexual lust`. Shared with the Japanese.
+
 ### Priority
 
-- Nothing to do.
+- Low-priority points only.
 
 ## Canto 27
 
@@ -456,12 +470,16 @@ Target: [en/purgatorio/31.txt](31.txt)
 
 ## Canto 32
 
-Target: [en/purgatorio/32.txt](32.txt)
+Target: [en/purgatorio/32.txt](32.txt), [en/purgatorio-1.md](../purgatorio-1.md)
 
 ### Translation (`32.txt`)
 
 - **l. 73** `As those who, at seeing the little flowers of the apple tree` (Low). *a veder* goes with *condotti* (l. 76): they were led there to see the flowers. Italian: *Quali a veder de' fioretti del melo*. Suggested: `As those who, to see the little flowers of the apple tree`. Shared with the Japanese.
 - **l. 139** `recovered itself, and was recovered` (Low). *si ricoperse ... ricoperta* is covered again, with feathers. “recovered” reads as made well. Italian: *si ricoperse, e funne ricoperta*. Suggested: `covered itself again, and covered again was`.
+
+### Summary (`purgatorio-1.md`)
+
+- **line 32** `finally dragged away by a prostitute and a giant` (Low). In 32:158 only the giant drags the cart away, and the whore with it. Suggested: `finally dragged away, together with a prostitute, by a giant`. Shared with the Japanese.
 
 ### Priority
 
@@ -469,15 +487,28 @@ Target: [en/purgatorio/32.txt](32.txt)
 
 ## Canto 33
 
-Target: [en/purgatorio/33.txt](33.txt)
+Target: [en/purgatorio/33.txt](33.txt), [en/purgatorio-1.md](../purgatorio-1.md)
 
 ### Translation (`33.txt`)
 
 - No issues found.
 
+### Summary (`purgatorio-1.md`)
+
+- **line 33** `has Matelda immerse him in the Eunoè` (Low). Dante drinks from it: *lo dolce ber* (33:138). He is immersed in the Lethe, in canto 31. Suggested: `has Matelda lead him to drink from the Eunoè`. Shared with the Japanese.
+
 ### Priority
 
-- Nothing to do.
+- Low-priority points only.
+
+## Summaries in three languages
+
+Target: [en/purgatorio.md](../purgatorio.md)
+
+### Summary (`purgatorio.md`)
+
+- **Canto 9, line 83** `Shortly before dawn, in the Valley of the Rulers, Dante, overcome by his mortal nature, falls asleep on the grass. He has a prophetic dream` (Medium). He falls asleep when the night has made nearly three steps (9:7–12). It is the dream that comes near the morning (9:13–19). Suggested: `In the Valley of the Rulers, Dante, overcome by his mortal nature, falls asleep on the grass. Shortly before dawn he has a prophetic dream`. Shared with the Japanese.
+- **Canto 27, line 253** `Dante's resolve wavers and melts away` (Low). What softens is his stubbornness in not entering the fire. “resolve” says the opposite. Italian (27:40): *la mia durezza fatta solla*. Suggested: `Dante's stubbornness wavers and melts away`. Shared with the Japanese.
 
 ## Left unchanged
 

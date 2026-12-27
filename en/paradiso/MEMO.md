@@ -4,11 +4,11 @@ Review notes on the AI-generated English translation (`en/paradiso/*.txt`) of al
 
 Only plain errors are listed: a wrong subject, object or speaker, a word taken for another, a negation or condition lost or turned round, something left out, or a sentence that cannot be understood. Wording, tone, register and literal translations that can be understood are left as they are, and the suggestions change as little as possible. Places that are not plainly wrong are under “Left unchanged”.
 
-This memo has 35 points: 1 high (the meaning is wrong or reversed, or the text is not translated), 6 medium (a clear error of detail) and 28 low (small but plain). 1 of the low points is in the summaries (`en/paradiso.md`). 17 are shared with the Japanese and marked so (see [ja/paradiso/MEMO.md](../../ja/paradiso/MEMO.md)); the others concern the English only. “l.” is a line of the poem, which is also the line of the file. The wording before the fix and the suggested one are in `code` type, with “/” for a line break. The points under “Left unchanged” and the cross-canto points are not counted.
+This memo has 38 points: 1 high (the meaning is wrong or reversed, or the text is not translated), 7 medium (a clear error of detail) and 30 low (small but plain). 1 of the medium and 3 of the low points are in the summaries (`en/paradiso.md`). 20 are shared with the Japanese and marked so (see [ja/paradiso/MEMO.md](../../ja/paradiso/MEMO.md)); the others concern the English only. “l.” is a line of the poem, which is also the line of the file. The wording before the fix and the suggested one are in `code` type, with “/” for a line break. The points under “Left unchanged” and the cross-canto points are not counted.
 
-The fixes were applied on 2026-12-28: 34 of the 35 points as suggested, and the 15 lines of 18:100–114, which were left in Italian, by translating them again with Gemini 2.5 Pro, since the text of this repository is its translation. The new lines were read against the Italian and have no plain error. The translation of them given here is for reference. The findings below describe the text before the fixes (31dcf9a). `PROPER_NOUNS.tsv` has *Tobit* now. The names in their Italian form are left as they are.
+The fixes were applied on 2026-12-28: 37 of the 38 points as suggested, and the 15 lines of 18:100–114, which were left in Italian, by translating them again with Gemini 2.5 Pro, since the text of this repository is its translation. The new lines were read against the Italian and have no plain error. The translation of them given here is for reference. The findings below describe the text before the fixes (31dcf9a). `PROPER_NOUNS.tsv` has *Tobit* now. The names in their Italian form are left as they are.
 
-Not verified: the summaries (`en/paradiso.md`, `en/paradiso-1.md`) were checked only at the places where the translation has a finding.
+The summaries (`en/paradiso.md`, `en/paradiso-1.md`) were checked first at the places where the translation or the Italian summary ([it/MEMO.md](../../it/MEMO.md)) has a finding, and then compared as a whole, sentence by sentence, with the Italian and Japanese ones. The second check found nothing more in the English. The points in the summaries of cantos 4, 5 and 19 were added after a reading of the Italian ones, which have been corrected in the same way.
 
 Base text: the Italian of [dante-corpus](https://github.com/7shi/dante-corpus) (Project Gutenberg ebook 1000), from which the translations are made.
 
@@ -50,11 +50,15 @@ Target: [en/paradiso/03.txt](03.txt)
 
 ## Canto 4
 
-Target: [en/paradiso/04.txt](04.txt)
+Target: [en/paradiso/04.txt](04.txt), [en/paradiso.md](../paradiso.md)
 
 ### Translation (`04.txt`)
 
 - **l. 48** `and the other who made Tobias healthy again.` (Low). *l'altro che Tobia rifece sano*: the one who is healed is the father, Tobit. Tobias is his son. Italian: *e l'altro che Tobia rifece sano*. Suggested: `and the other who made Tobit healthy again.`. Shared with the Japanese.
+
+### Summary (`paradiso.md`)
+
+- **line 35** `did not have such an integral will, otherwise they would have returned to the cloister once free, as Lawrence and Mucius did` (Low). In 4:82–86 Lawrence and Mucius are examples of a whole will. The present text has them return to the cloister. Suggested: `did not have a will as integral as that of Lawrence and Mucius, otherwise they would have returned to the cloister once free`. Shared with the Japanese.
 
 ### Priority
 
@@ -62,12 +66,16 @@ Target: [en/paradiso/04.txt](04.txt)
 
 ## Canto 5
 
-Target: [en/paradiso/05.txt](05.txt)
+Target: [en/paradiso/05.txt](05.txt), [en/paradiso.md](../paradiso.md)
 
 ### Translation (`05.txt`)
 
 - **l. 55** `But let no one shift a cargo to his shoulder` (Low). *trasmuti carco a la sua spalla* is to change the burden on one's shoulder, that is, the matter of the vow. Italian: *Ma non trasmuti carco a la sua spalla*. Suggested: `But let no one change the burden on his shoulder`.
 - **l. 120** `to be enlightened by us, satisfy yourself at your pleasure."` (Low). *di noi chiarirti* is to be told about these spirits. Italian: *di noi chiarirti, a tuo piacer ti sazia»*. Suggested: `to be enlightened about us, satisfy yourself at your pleasure."`. Shared with the Japanese.
+
+### Summary (`paradiso.md`)
+
+- **line 41** `Dante's unspoken question` (Low). Dante has asked it aloud in 4:136–138. Suggested: `Dante's question`. Shared with the Japanese.
 
 ### Priority
 
@@ -255,15 +263,19 @@ Target: [en/paradiso/18.txt](18.txt)
 
 ## Canto 19
 
-Target: [en/paradiso/19.txt](19.txt)
+Target: [en/paradiso/19.txt](19.txt), [en/paradiso.md](../paradiso.md)
 
 ### Translation (`19.txt`)
 
 - **l. 81** `with a sight that is short by a span?` (Low). *corta d'una spanna* is a sight that reaches only a span. “short by a span” has it fall short by that much. Italian: *con la veduta corta d'una spanna?*. Suggested: `with a sight that is short as a span?`.
 
+### Summary (`paradiso.md`)
+
+- **line 181** `the avarice of Frederick of Sicily, and the cowardice of Charles II of Anjou` (Medium). In 19:130–131 both the avarice and the baseness are Frederick's. Of Charles (19:127–129) it is said that his goodness is marked with an I (one) and the contrary with an M (a thousand). Suggested: `the avarice and baseness of Frederick of Sicily, and the scant goodness and many faults of Charles II of Anjou`. Shared with the Japanese.
+
 ### Priority
 
-- Low-priority points only.
+- Medium: summary, line 181.
 
 ## Canto 20
 
