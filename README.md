@@ -6,7 +6,7 @@ This project translates Dante's Divine Comedy from Italian to English and Japane
 
 > [!NOTE]
 > All translations in this repository are machine-generated (Gemini 2.5 Pro) and have not been reviewed by a human translator.
-> Plain errors found in a comparison with the Italian by Claude Opus 5.6 have been corrected, as recorded in the `MEMO.md` of each canticle in `en/` and `ja/`.
+> Plain errors found in a comparison with the Italian by Claude Opus 5.6, consulting other translations (see [References](#references)), have been corrected, as recorded in the `MEMO.md` of each canticle in `en/` and `ja/`.
 > Errors and mistranslations may still be present.
 > These files are provided as-is for reference and study purposes only.
 
@@ -130,7 +130,13 @@ See [templates/README.md](templates/README.md) for the build/deploy steps.
 
 The site is built directly from the expanded `it/`, `en/` and `ja/` files (not from `en.jsonl` / `ja.jsonl`), since translation and summary fixes are made in those expanded files directly. Re-running `make -C translate convert` regenerates `en/` / `ja/`'s translation `.txt` files from the jsonl and would overwrite any hand-fix made directly in them, which is why it lives in `translate/` rather than the root `Makefile`.
 
+## References
+
+The line-by-line translations of the following projects were consulted on doubtful lines when the translations of this repository were corrected. Each project is also published as a website, linked from its repository.
+
+- [dante-la-el](https://github.com/7shi/dante-la-el) - Transcriptions of historical English, Ancient Greek and Latin translations of the Divine Comedy, with translations and grammar commentaries in English and Japanese, and commentaries on each canto in English, Modern Greek and Esperanto as an appendix. Its English translation was consulted, and the Japanese spellings of proper nouns follow its name tables.
+- [dante-commentary](https://github.com/7shi/dante-commentary) - Commentaries in Japanese on each canto of the Divine Comedy, with a Japanese translation of the whole text, which was consulted.
+
 ## Related Previous Projects
 
 - [dante-gemini](https://github.com/7shi/dante-gemini) - A multilingual exploration of Dante's Divine Comedy using Gemini 1.0 Pro, featuring detailed linguistic analysis of the opening lines in Italian, English, Hindi, Chinese, Ancient Greek, Arabic, Bengali and other languages with word-by-word breakdowns, grammatical details, and etymologies.
-- [dante-la-el](https://github.com/7shi/dante-la-el) - Originally started as a project to transcribe historical Latin and Ancient Greek translations of Dante's Divine Comedy, but evolved into an early LLM experimentation project when AI became the primary focus, exploring computational linguistic analysis methods.
